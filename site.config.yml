@@ -1,0 +1,502 @@
+# =====================================================================================
+#  SITE.CONFIG.YML  -  the ONE file you edit to make this website yours.
+# =====================================================================================
+#  1. Change the text after each colon.   2. Swap the pictures in /photos (same file names, or
+#  update the paths below).   3. Save, push to GitHub, and the site rebuilds in about a minute.
+#
+#  Rules of thumb
+#   * Keep the indentation (the spaces at the start of each line) exactly as it is.
+#   * Wrap text in "quotes" if it contains a colon (:) or starts with a symbol.
+#   * Lines starting with # are notes to you. They never show on the site.
+#   * You can write {phone}, {email}, {company}, {short}, {city}, {region}, {state}, {street}
+#     and {hours} inside any text.
+#     They are replaced with the values from the "business" section, so you only type them once.
+#   * Text can contain a link like [words to click](page.html). A blank line starts a new paragraph
+#     (use "text: |-" instead of "text: >-" for a field that needs one).
+#   * To add a service, review, FAQ or town, copy one "- " item and edit the copy.
+#   * No prices are shown anywhere on this template. Add your own only if the client asks.
+# =====================================================================================
+
+# ---------- 1. SITE SETTINGS ----------------------------------------------------------
+site:
+  # The public web address of the finished site, with https:// and a final slash.
+  url: https://martialsystems.github.io/handyman-demo/
+  # true  = shows "demo / fictional company" notices (for sales demos).
+  # false = a real client site: removes every demo notice.
+  demo: true
+  # Where the quote form sends requests. Leave "" and the form only shows a confirmation.
+  # Works with any form service that accepts a normal form post and returns JSON
+  # (for example Formspree or Web3Forms): paste the endpoint address they give you.
+  form_endpoint: ""
+  # Extra hidden fields some form services need, like  access_key: "your-key". Usually empty.
+  form_extra_fields: {}
+  # Show "Site by Martial Web Studios" in the footer of a real (demo: false) site.
+  show_credit: true
+
+# ---------- 2. BUSINESS ---------------------------------------------------------------
+business:
+  name: Plumb & Level Home Repair
+  tagline: "{city}, {region} · since 2011"     # small line under the name in the header
+  short_name: Plumb & Level                               # short form used inside sentences
+  trade: handyman company                             # used in demo notices and the privacy page
+  schema_type: HomeAndConstructionBusiness            # for Google. Leave as is.
+  phone: (615) 555-0188                               # 10 digits; every call button uses it
+  email: hello@plumbandlevel.example
+  license: Insured · Background-checked technicians   # optional footer line, or ""
+  address:
+    street: 214 Depot Street
+    city: Marlow Springs
+    state: TN
+    state_full: Tennessee                            # written out, used in titles
+    zip: "37000"
+  hours:                                              # one line per day or group of days
+    - days: Mon – Fri
+      time: 7:30 AM – 5:30 PM
+    - days: Sat
+      time: 8:00 AM – 1:00 PM
+    - days: Sun
+      time: Closed
+  hours_note: Text us a photo of the job any time and we'll reply the next business morning.
+  social:                                             # delete a line you don't use, or leave url ""
+    - label: Facebook
+      url: ""
+    - label: Instagram
+      url: ""
+    - label: Google reviews
+      url: ""
+
+# ---------- 3. LOOK: colours and logo mark ---------------------------------------------
+theme:
+  primary: "#1b2a4a"        # dark colour: header marks, dark bands, footer accents. Must be dark.
+  accent: "#b32d2e"         # buttons and highlights. Must be dark enough for white text.
+  accent_light: "#ffb4a8"   # accent used on dark backgrounds. Optional.
+  link: ""                  # text link colour. Leave "" to use a darker accent.
+logo:
+  icon: hammer              # tree | gable | house | hammer | wrench   (the small mark by the name)
+
+# ---------- 4. BUTTON AND MENU WORDS ---------------------------------------------------
+labels:
+  nav_services: Services
+  nav_process: How it works
+  nav_reviews: Reviews
+  nav_area: Service area
+  nav_faq: FAQ
+  services_heading: What we fix and build            # heading above the services
+  call_label: Call or text                            # tiny label above the phone number in the header
+  cta_short: Free quote                               # header button, mobile bar, footer link
+  cta_long: Get a free quote                          # hero button
+  cta_request: Request a free quote                   # button in the bottom banner
+  cta_dock: Quote                                     # word on the floating contact bar
+  hours_heading: Office hours
+  address_label: "Shop and office:"
+  faq_help: "Don't see yours? Call"
+
+# ---------- 5. HOME PAGE ---------------------------------------------------------------
+home:
+  search:                                             # what Google shows
+    title: "{company} | Handyman in {city}, {region}"
+    description: >-
+      Handyman and home repair in {city}, {region} since 2011. Drywall,
+      painting, trim carpentry, fixtures, doors, decks and fences. Call {phone}.
+    share_text: "Handyman and home repair in {city}, {region}. Send us your to-do list."
+
+  hero:                                               # the first screen
+    eyebrow: "Handyman and home repair · {city}, {region}"
+    headline: The to-do list you keep meaning to get to? We'll get to it.
+    intro: >-
+      Drywall, paint, trim, fixtures, doors, decks and fences, done by one
+      background-checked technician who shows up when we said we would and
+      cleans up before leaving.
+    highlights:                                       # three short proof points
+      - Local and family-run since 2011
+      - Insured, with background-checked technicians
+      - One-year guarantee on our workmanship
+    photo: /photos/hero.jpg
+    photo_description: >-
+      Bright living room corner with a freshly painted wall, a step ladder, an
+      open red toolbox, a drop cloth and a new white door
+    photo_caption: Fresh paint, new door trim and a tidy room, Linden Park
+
+  at_a_glance:                                        # the strip under the hero (4 items)
+    - title: Free quotes
+      detail: Send photos or book a quick visit
+    - title: One call, many jobs
+      detail: Bundle your list into one visit
+    - title: On time
+      detail: A text when we're on the way
+    - title: Tidy work
+      detail: Drop cloths, vacuum, and no mess left
+
+  services:
+    intro: >-
+      Small and mid-size home repairs and installs within about 30 miles of
+      {city}, for houses, condos, rentals and small offices.
+    items:                                            # each service has a photo; page: feature links to the list page
+      - title: Repairs and patching
+        text: >-
+          Drywall holes, cracked plaster, sticky doors, loose railings, squeaky
+          floors and the other little things. We find the cause first so the fix lasts.
+        photo: /photos/repairs.jpg
+        photo_description: Gloved hands smoothing joint compound over a drywall patch with a wide knife
+        anchor: repairs
+      - title: Painting and touch-ups
+        text: >-
+          Rooms, accent walls, ceilings, cabinets and trim. We tape, cover and
+          prep properly, and leave your leftover paint labeled for next time.
+        photo: /photos/painting.jpg
+        photo_description: Person rolling sage green paint on a wall with blue tape along the white baseboard
+        anchor: painting
+      - title: Carpentry and trim
+        text: >-
+          Baseboards, crown, casings, shelves, built-ins and door installs, cut
+          tight and caulked clean so they look like they were always there.
+        photo: /photos/carpentry.jpg
+        photo_description: Gloved hands nailing white baseboard trim to a wall above a wood floor
+        anchor: carpentry
+      - title: Fixtures and installs
+        text: |-
+          Faucets, light fixtures, ceiling fans, towel bars, shelves, curtain rods and TV mounts, set level and secure.
+
+          [See how a visit works](honey-do.html)
+        photo: /photos/fixtures.jpg
+        photo_description: Hands tightening a chrome kitchen faucet at a white sink with a wrench and level on the counter
+        anchor: fixtures
+      - title: Decks, fences and doors
+        text: >-
+          Board replacement, loose posts, gates that drag, screen doors and
+          exterior trim. Outdoor repairs that stand up to the weather.
+        photo: /photos/outdoor.jpg
+        photo_description: Cordless drill driving a screw into a new cedar deck board beside a repaired wood fence
+        anchor: outdoors
+    last_card:
+      title: Not sure what you need?
+      text: >-
+        Send a photo and a sentence, like "the closet door rubs" or "paint
+        peeling in the bathroom," and we'll tell you what it takes. Quotes are free.
+      button: Send us your list
+
+  band:                                               # the dark call-to-action band
+    label: Got a list?
+    headline: Five small jobs cost less time than five separate calls.
+    text: >-
+      Most homes have a handful of small things waiting. Bundle them into one
+      list day, and one technician works through it while you get on with yours.
+    button: How a visit works
+    photo: /photos/list.jpg
+    photo_description: >-
+      Clipboard with a handwritten to-do list on a kitchen counter beside a tape
+      measure, a pencil, a screwdriver and a box of screws
+
+  why:
+    label: Why {short}
+    headline: Small jobs deserve the same care as big ones.
+    text: >-
+      Plenty of people will take the big job and skip the small one. We started
+      in {city} in 2011 doing just the small ones, and we still answer our own phone.
+    points:
+      - title: One technician, start to finish
+        text: >-
+          The person who quotes your job does your job, so nothing gets lost
+          between the estimate and the work.
+      - title: Clear quotes, no surprises
+        text: >-
+          You'll know the scope, the materials and what's included before we
+          pick up a tool. If we find something extra, we ask first.
+      - title: We show up and call ahead
+        text: >-
+          A time window up front and a text when we're on our way. If we're
+          running late, you'll hear it from us first.
+      - title: We clean up
+        text: >-
+          Drop cloths down, dust contained, trash hauled and floors vacuumed
+          before we say goodbye.
+
+  process:
+    headline: From first message to finished list
+    steps:
+      - title: Tell us about it
+        text: >-
+          Call, text photos, or use the form. We ask a few questions so we know
+          what to bring.
+      - title: Get a written quote
+        text: >-
+          Simple jobs are quoted from photos. Bigger ones get a quick visit.
+          Either way you get it in writing, usually within one business day.
+      - title: Pick a day
+        text: >-
+          We book a window that works for you, and bundle small jobs into one visit.
+      - title: We do the work
+        text: >-
+          Your technician arrives on time, protects floors and furniture, and
+          works through the list.
+      - title: Walk-through
+        text: >-
+          You check everything with the technician before we leave, and you pay
+          when you're happy.
+
+  reviews:
+    headline: What homeowners say
+    note: >-
+      Sample reviews written for this demo. A live site would show real reviews
+      with a link to where they were posted.
+    items:
+      - quote: >-
+          I had eleven things on a list that had been on my fridge for two years.
+          They were done in one day, and the house was cleaner than when they arrived.
+        name: Carla M.
+        town: Marlow Springs
+        job: a day of small repairs
+      - quote: >-
+          Hung heavy shelves, fixed a sticking door, replaced a faucet. He
+          texted when he was on his way and showed me each fix before leaving.
+        name: Dwayne P.
+        town: Linden Park
+        job: shelves and fixtures
+      - quote: >-
+          As a landlord I need turnovers done fast and done right. Patch, paint,
+          trim and a new fan, finished in two days. They're my first call now.
+        name: Priya and Ben N.
+        town: Oakmere
+        job: rental turnover
+
+  service_area:
+    headline: "{city} and about 30 miles around"
+    text: >-
+      We keep our territory small so we can show up when we say we will. Outside
+      these towns? Call anyway. For bigger lists we travel farther.
+    towns:
+      - Marlow Springs
+      - Linden Park
+      - Oakmere
+      - Birch Landing
+      - Calder Mills
+      - East Pruitt
+      - Fallow Creek
+      - Harlan Grove
+      - North Weaver
+      - Sutter's Rest
+
+  faq:
+    headline: Questions people ask us
+    items:
+      - question: What kinds of jobs do you take?
+        answer: >-
+          Small and mid-size repairs and installs: drywall, paint, trim, doors,
+          fixtures, mounting, decks and fences. If a job is outside what we do,
+          we'll say so and point you to someone who does it well.
+      - question: Is there a minimum job size?
+        answer: >-
+          No job is too small to ask about. For very small jobs we'll often suggest
+          bundling them into one visit so your time is well used.
+      - question: How do you charge?
+        answer: >-
+          Defined jobs are quoted for the whole job. Open-ended work is by the
+          hour with a cap we agree on. You'll know which before we start, and
+          you'll get it in writing.
+      - question: Are you licensed and insured?
+        answer: >-
+          We're insured, and our technicians are background-checked. For work
+          that requires a licensed trade, like the electrical panel, gas lines or
+          major plumbing, we'll tell you and bring in a licensed partner.
+      - question: Do you supply the materials?
+        answer: >-
+          Either way. We can pick up and itemize materials, or install what you've
+          already bought. We'll tell you if something you've chosen won't work.
+      - question: Do I need to be home?
+        answer: >-
+          For the first visit, yes. After that it's up to you. Many clients give
+          us a lockbox code and get a text with photos when the work is done.
+      - question: What if something isn't right afterward?
+        answer: >-
+          Call us. Our work carries a one-year guarantee on workmanship, and
+          we'll come back and make it right.
+
+  bottom_banner:
+    headline: Get your list started.
+    text: >-
+      Free quote, in writing. Most quotes are back to you within one business day.
+
+# ---------- 6. TO-DO LIST PAGE ---------------------------------------------------------
+# This page is linked from the menu and the dark band on the home page. Rewrite it
+# for any trade's "how to work with us" page.
+feature:
+  slug: honey-do                       # page address: yoursite/honey-do.html
+  nav_label: Your to-do list           # word in the top menu
+  menu_label: How a visit works
+  title: Got a list? Here's how a visit works
+  meta_description: >-
+    How to get ready for a handyman visit: write your list, take photos, and what
+    we take on. {company}, {city}, {state}.
+  intro: >-
+    A few minutes of prep lets us quote accurately, bring the right materials,
+    and get everything on your list done in one visit.
+  call_button: Call
+  book_button: Get a free quote
+  checklist:
+    headline: Before we arrive
+    items:
+      - title: Write it all down
+        text: Everything, even the tiny stuff. The sticky drawer and the loose towel bar count.
+      - title: Take a photo of each one
+        text: A wide shot and a close-up. For anything we'll hang or fit, add the wall or space it's going on.
+      - title: Measure what matters
+        text: Height or width of anything we're fitting, like a door, a shelf or a gap. A rough number is fine.
+      - title: Clear the way
+        text: Move small items away from the work areas, and tell us about pets or anything fragile.
+      - title: Pick your finishes
+        text: Have your paint colors, hardware or fixtures on hand, or ask us to bring samples to choose from.
+    photo: /photos/list.jpg
+    photo_description: >-
+      Clipboard with a handwritten to-do list beside a tape measure, a pencil, a
+      screwdriver and a box of screws
+    caption: A to-do list, a tape measure and a pencil are all you need to start.
+  signs:
+    headline: What we take on
+    intro: "Small and mid-size jobs, usually finished in a day or less:"
+    items:
+      - Drywall patching, painting and caulking
+      - Trim, doors, shelves and built-ins
+      - Fixture swaps like faucets, lights and fans
+      - Mounting TVs, mirrors, shelves and curtain rods
+      - Deck, fence and gate repairs
+    outro: >-
+      Some work needs a licensed trade, such as electrical panels, gas lines,
+      major plumbing and structural changes. We'll tell you plainly, and bring in
+      a licensed partner or point you to one.
+    photo: /photos/fixtures.jpg
+    photo_description: Hands tightening a chrome kitchen faucet at a white sink with a wrench and level on the counter
+    caption: Swapping a kitchen faucet, one of the most common jobs on a list.
+  steps:
+    headline: How a handyman day works
+    intro: Here's what to expect when your list day arrives.
+    items:
+      - title: A text when we're on the way
+        text: You get a message with your technician's name and arrival time.
+      - title: A walk through the list
+        text: We go over every item with you, confirm the plan, and point out anything we'd change.
+      - title: Floors and furniture covered
+        text: Drop cloths down and furniture protected before any dust or paint appears.
+      - title: Work, in a sensible order
+        text: Messy work first, finishes last, so nothing gets re-done.
+      - title: Final walk-through
+        text: We check every item with you and photograph the finished work. You pay when you're happy.
+    note:
+      title: Watch out for door-to-door offers
+      text: >-
+        Be careful with anyone who shows up unasked, wants cash up front for
+        materials, or can't give you a written quote and proof of insurance. A local
+        company with a permanent address and references won't need to.
+
+# ---------- 7. QUOTE FORM PAGE ---------------------------------------------------------
+estimate:
+  title: Free handyman quote
+  meta_description: >-
+    Request a free written quote from {company} in {city}, {state}. Send your
+    to-do list or a single job. Urgent repair? Call {phone}.
+  heading: Request a free quote
+  intro: >-
+    Tell us what needs doing. Your technician will reply within one business day,
+    usually with a few questions and a time for a quote.
+  needs_legend: What do you need?
+  needs:                               # tap-to-choose options (value is what gets sent)
+    - Repairs and patching
+    - Painting
+    - Carpentry or trim
+    - Fixture or mounting
+    - Deck, fence or door
+    - A list of small jobs
+  selects:                             # up to two extra drop-down questions
+    - name: home
+      label: Type of home
+      options: [House, Condo or apartment, Rental property, Small office or shop]
+    - name: jobs
+      label: How many jobs
+      options: [Not sure, Just one, 2 to 4 jobs, 5 or more (a list)]
+  radios:                              # extra choose-one questions
+    - name: urgent
+      legend: Is something broken or unsafe right now?
+      options: ["Yes", "No", Not sure]
+      default: No
+    - name: time
+      legend: Best time to reach you
+      options:
+        - Morning
+        - Afternoon
+        - {value: Evening, label: After 5 PM}
+        - {value: Any, label: Any time}
+      default: Any
+  note_label: What needs doing?
+  note_hint: For example "closet door rubs, two holes to patch in the hall, and a ceiling fan to hang".
+  submit_label: Send request
+  done_title: Request received
+  done_text: Thanks. We have your request and will be in touch within one business day.
+  urgent:                              # the dark box beside the form
+    title: Something broken right now?
+    text: For active leaks, shut off the water at the main first. For a gas smell, leave the house and call the gas company. For other urgent repairs we'll try to get out within a day.
+  next_steps:
+    - We reply within one business day.
+    - We quote from photos, or visit for a quick look.
+    - You get a written quote and pick a day.
+
+# ---------- 8. CHAT HELPER ---------------------------------------------------------------
+# The little chat button answers common questions from the text below (in demo mode, no AI,
+# nothing is sent anywhere). "k" = words a visitor might type, "a" = the answer,
+# "n" = optional follow-up question ("c: true" also offers to leave contact details).
+chat:
+  greeting: Hi! Ask about free quotes, repairs, painting, fixtures, decks or our hours.
+  fallback: I'm not sure about that one. Leave your details below and the office will get back to you, or call {phone}.
+  leadAsk: Happy to set that up. Leave your name and a phone number or email below and the office will be in touch.
+  leadThanks: Thanks{name}! On the live site, your details would go to the office by email and a technician would get back to you to set up your quote.
+  noItem: I don't see "{thing}" listed on this site, so I can't answer that. Leave your details below and the office will get back to you.
+  noItemGeneric: I don't see that on this site, but the office can answer it. Leave your details below and they'll get back to you.
+  contactIntro: The office will get back to you.
+  noteHint: What needs doing? For example, a patch and a fixture swap. (300 characters max)
+  no_price: The site doesn't list a price for that. Quotes are free and in writing, usually within one business day. Leave your details below and the office will get back to you.
+  items:                               # answers about specific services
+    - k: [repair, patch, drywall, hole, plaster, squeak, sticky, stuck, rubs]
+      a: Repairs cover drywall holes, cracked plaster, sticking doors, loose railings and squeaky floors. We find the cause first so the fix lasts. See [repairs](./#repairs).
+    - k: [paint, painting, touch-up, touch up, ceiling, cabinet]
+      a: We paint rooms, accent walls, ceilings, cabinets and trim, with proper taping, covering and prep. See [painting](./#painting).
+    - k: [trim, baseboard, crown, casing, shelf, shelves, built-in, carpentry, door install]
+      a: Carpentry covers baseboards, crown, casings, shelves, built-ins and door installs, cut tight and caulked clean. See [carpentry and trim](./#carpentry).
+    - k: [faucet, light, fixture, fan, tv, mount, mounting, curtain, towel]
+      a: We install faucets, light fixtures, ceiling fans, towel bars, shelves, curtain rods and TV mounts, set level and secure. See [fixtures and installs](./#fixtures).
+    - k: [deck, fence, gate, outdoor, screen door, exterior]
+      a: Outdoor repairs include deck boards, loose posts, gates that drag, screen doors and exterior trim. See [decks, fences and doors](./#outdoors).
+    - k: [estimate, quote]
+      free: true
+      a: Quotes are free and in writing, usually within one business day. You can request one on [the quote page](estimate.html).
+      contact: true
+  answers:                             # general answers; "priority: true" is checked first
+    - priority: true
+      k: [leak now, leaking now, water everywhere, burst, gas smell, emergency, flooding]
+      a: For active water, shut off the supply at the main first. For a gas smell, leave the house and call the gas company. Then call {phone} and we'll try to help within a day.
+    - k: [hour, open, close, saturday, sunday, weekend, when]
+      a: "The office is open {hours}."
+      n: {q: "Want to request a free quote?", c: true}
+    - k: [price, cost, how much, expensive, rates, hourly]
+      a: The site doesn't list prices. Quotes are free and in writing; defined jobs are quoted for the whole job, open-ended work by the hour with a cap you agree on. See [the FAQ](./#faq).
+      n: {q: "Want a free written quote?", c: true}
+    - k: [list, bundle, several, many jobs, honey-do, honey do]
+      a: Yes. Bundling small jobs into one visit is how most of our clients work. See [how a visit works](honey-do.html).
+      n: {q: "Want to send us your list?", c: true}
+    - k: [how long, one day, schedule, book]
+      a: Most small lists are finished in a day. Larger ones may take two. We book a time window and text you when we're on the way.
+      n: {q: "Want a written quote first?", c: true}
+    - k: [license, licensed, insured, insurance, guarantee, warranty, background]
+      a: We're insured, our technicians are background-checked, and our work carries a one-year guarantee on workmanship. For electrical panel, gas or major plumbing work, we bring in a licensed partner.
+      n: {q: "Want a free quote?", c: true}
+    - k: [area, where, serve, town, miles, address, location]
+      a: We work within about 30 miles of {city}, {state}, and travel farther for bigger lists. The shop and office are at {street}. See [service area](./#area).
+      n: {q: "Want a free quote for your home?", c: true}
+    - k: [financ, payment, pay]
+      a: The site doesn't cover payment or financing. You pay when you're happy with the finished work. Leave your details below for more, or call {phone}.
+    - k: [material, materials, supply, bring]
+      a: Either way. We can pick up and itemize materials, or install what you've already bought.
+    - k: [be home, be there, key, lockbox, pets]
+      a: For the first visit, yes. After that it's up to you. Please keep pets away from the work area.
+      n: {q: "Want to request a free quote?", c: true}
+    - k: [phone, call, contact, email, text]
+      a: Call or text {phone}, or email {email}.
+    - k: [hi, hello, hey]
+      a: Hi! Got a repair, an install, or a whole list?
