@@ -71,8 +71,10 @@ theme:
   accent: "#b32d2e"         # buttons and highlights. Must be dark enough for white text.
   accent_light: "#ffb4a8"   # accent used on dark backgrounds. Optional.
   link: ""                  # text link colour. Leave "" to use a darker accent.
+  heading_font: sans         # headline font: sans | serif | rounded (system fonts, nothing to download)
+  radius: 4                 # corner rounding in pixels: 0 = square, up to 24 = very round
 logo:
-  icon: hammer              # tree | gable | house | hammer | wrench   (the small mark by the name)
+  icon: hammer              # tree | gable | house | hammer | wrench | drop | bolt | leaf | snowflake | flame
 
 # ---------- 4. BUTTON AND MENU WORDS ---------------------------------------------------
 labels:
@@ -101,6 +103,7 @@ home:
     share_text: "Handyman and home repair in {city}, {region}. Send us your to-do list."
 
   hero:                                               # the first screen
+    layout: split                                     # split = text beside the photo, overlay = text over a full-width photo
     eyebrow: "Handyman and home repair · {city}, {region}"
     headline: The to-do list you keep meaning to get to? We'll get to it.
     intro: >-

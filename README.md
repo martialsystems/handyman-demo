@@ -14,7 +14,7 @@ Plumb & Level Home Repair and Marlow Springs, Tennessee are fictional. The addre
 
 - `site`: web address, demo notices on or off, form endpoint, footer credit
 - `business`: name, tagline, phone, email, address, opening hours, licence line, social links
-- `theme` and `logo`: three colours (with automatic contrast checks) and a logo mark
+- `theme` and `logo`: three colours (with automatic contrast checks), headline font, corner rounding and one of ten logo marks
 - `labels`: menu and button wording
 - `home`: search text, hero, at-a-glance strip, repairs and patching, painting, carpentry and trim, fixtures and installs, and decks, fences and doors, call-to-action band, why us, process, reviews, service area, FAQ, bottom banner
 - `feature`: the "how a visit works" page
