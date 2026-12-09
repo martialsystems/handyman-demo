@@ -40,8 +40,8 @@ business:
   short_name: Plumb & Level                               # short form used inside sentences
   trade: handyman company                             # used in demo notices and the privacy page
   schema_type: HomeAndConstructionBusiness            # for Google. Leave as is.
-  phone: (615) 555-0188                               # 10 digits; every call button uses it
-  email: hello@plumbandlevel.example
+  phone: (219) 207-2847                               # 10 digits; every call button uses it
+  email: Sam@martialsys.net
   license: Insured · Background-checked technicians   # optional footer line, or ""
   address:
     street: 214 Depot Street
